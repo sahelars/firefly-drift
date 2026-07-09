@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150f33"/>
+      <stop offset="0.5" stop-color="#1c2450"/>
+      <stop offset="0.85" stop-color="#173a52"/>
+      <stop offset="1" stop-color="#124252"/>
+    </linearGradient>
+    <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1c33"/>
+      <stop offset="1" stop-color="#0a1526"/>
+    </linearGradient>
+    <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091223"/>
+      <stop offset="1" stop-color="#060c19"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6c0" stop-opacity="1"/>
+      <stop offset="0.25" stop-color="#ffe58a" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#ffd75e" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffd75e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#fff3ae"/>
+      <stop offset="1" stop-color="#ffd75e"/>
+    </radialGradient>
+    <clipPath id="tile">
+      <rect x="4" y="4" width="120" height="120" rx="27"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect x="4" y="4" width="120" height="120" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#dfe8ff">
+      <circle cx="22" cy="24" r="1.1" opacity="0.7"/>
+      <circle cx="44" cy="15" r="0.8" opacity="0.5"/>
+      <circle cx="63" cy="28" r="0.9" opacity="0.6"/>
+      <circle cx="96" cy="18" r="1.2" opacity="0.75"/>
+      <circle cx="111" cy="38" r="0.8" opacity="0.5"/>
+      <circle cx="18" cy="52" r="0.9" opacity="0.45"/>
+      <circle cx="82" cy="12" r="0.7" opacity="0.4"/>
+      <circle cx="34" cy="38" r="0.7" opacity="0.4"/>
+      <circle cx="104" cy="60" r="0.9" opacity="0.5"/>
+    </g>
+
+    <!-- drift trail -->
+    <path d="M 18 108 C 30 84, 24 66, 44 60 C 62 55, 60 74, 74 62 C 82 55, 78 48, 82 44"
+          fill="none" stroke="#ffe9a0" stroke-width="2.6"
+          stroke-linecap="round" stroke-dasharray="0.5 8.5" opacity="0.65"/>
+
+    <!-- firefly glow -->
+    <circle cx="84" cy="42" r="40" fill="url(#glow)"/>
+
+    <!-- firefly -->
+    <g>
+      <ellipse cx="79" cy="36" rx="7" ry="5.2" fill="#2a3b55" opacity="0.9"
+               transform="rotate(-38 79 36)"/>
+      <ellipse cx="88" cy="33" rx="7" ry="4.6" fill="#33465f" opacity="0.75"
+               transform="rotate(-14 88 33)"/>
+      <circle cx="83" cy="40" r="4.6" fill="#3d4f68"/>
+      <ellipse cx="85.5" cy="45" rx="5.6" ry="6.8" fill="url(#core)"
+               transform="rotate(-30 85.5 45)"/>
+    </g>
+
+    <!-- hills -->
+    <path d="M 4 104 Q 34 88 62 100 T 124 96 L 124 124 L 4 124 Z" fill="url(#hillA)"/>
+    <path d="M 4 112 Q 44 100 78 112 T 124 108 L 124 124 L 4 124 Z" fill="url(#hillB)"/>
+
+    <!-- grass blades -->
+    <g stroke="#0d1a2e" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <path d="M 24 112 C 24 106, 22 103, 20 100"/>
+      <path d="M 30 113 C 30 107, 32 104, 33 101"/>
+      <path d="M 98 110 C 98 104, 96 101, 95 98"/>
+      <path d="M 105 111 C 105 106, 107 103, 108 100"/>
+    </g>
+
+    <!-- tiny distant fireflies -->
+    <g fill="#ffe9a0">
+      <circle cx="38" cy="78" r="1.6" opacity="0.55"/>
+      <circle cx="58" cy="90" r="1.3" opacity="0.4"/>
+      <circle cx="112" cy="84" r="1.5" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- soft inner rim so the tile reads well on light and dark backgrounds -->
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="26.4" fill="none"
+        stroke="#8fa6ff" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>
